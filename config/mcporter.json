@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "composio": {
+      "baseUrl": "https://connect.composio.dev/mcp",
+      "headers": {
+        "x-consumer-api-key": "ck_zfXaOmXhdRTit3OyEwm2"
+      }
+    }
+  }
+}
