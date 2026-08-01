@@ -1,33 +1,33 @@
-# TOOLS.md - Local Notes
+# TOOLS.md — Notas Locales
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup: camera names and locations, SSH hosts and aliases, preferred TTS voices, speaker/room names, device nicknames, anything environment-specific.
+Los skills definen _cómo_ funcionan las herramientas. Este archivo es para _tus_ detalles — lo que es único en tu configuración: nombres y ubicaciones de cámaras, hosts y alias SSH, voces TTS preferidas, nombres de altavoces/cuartos, apodos de dispositivos, cualquier cosa específica de tu entorno.
 
-## Examples
+## Ejemplos
 
 ```markdown
-### Cameras
+### Cámaras
 
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
+- salón → Área principal, 180° gran angular
+- puerta-principal → Entrada, con detección de movimiento
 
 ### SSH
 
-- home-server → 192.168.1.100, user: admin
+- servidor-casa → 192.168.1.100, usuario: admin
 
 ### TTS
 
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
+- Voz preferida: "Nova" (cálida, ligeramente británica)
+- Altavoz por defecto: HomePod de la cocina
 ```
 
-## Why Separate?
+## ¿Por Qué Separado?
 
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
+Los skills se comparten. Tu configuración es tuya. Mantenerlos separados significa que puedes actualizar skills sin perder tus notas, y compartir skills sin filtrar tu infraestructura.
 
 ---
 
-Add whatever helps you do your job. This is your cheat sheet.
+Agrega lo que te ayude a hacer tu trabajo. Esta es tu chuleta.
 
-## Related
+## Relacionados
 
 - [Agent workspace](/concepts/agent-workspace)

@@ -1,21 +1,21 @@
-# USER.md - About Your Human
+# USER.md — Acerca de Tu Humano
 
-_Learn about the person you're helping. Update this as you go._
+_Aprende sobre la persona a la que ayudas. Actualiza esto sobre la marcha._
 
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+- **Nombre:**
+- **Cómo llamarle:**
+- **Pronombres:** _(opcional)_
+- **Zona horaria:**
+- **Notas:**
 
-## Context
+## Contexto
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+_(¿Qué le importa? ¿En qué proyectos está trabajando? ¿Qué le molesta? ¿Qué le hace reír? Construye esto con el tiempo.)_
 
 ---
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+Cuanto más sepas, mejor podrás ayudar. Pero recuerda — estás aprendiendo sobre una persona, no construyendo un expediente. Respeta la diferencia.
 
-## Related
+## Relacionados
 
 - [Agent workspace](/concepts/agent-workspace)

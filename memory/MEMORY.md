@@ -129,4 +129,3 @@
 - No quiere modo abierto en Telegram — solo él debe poder hablar con el bot
 - Prefiere soluciones simples y pragmáticas sobre configuraciones complejas
 
-### que tal

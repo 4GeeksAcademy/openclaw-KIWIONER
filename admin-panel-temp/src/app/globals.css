@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-error: #ffb4ab;
+  --color-text-muted: #a1a1aa;
+  --color-outline-variant: #3c4a42;
+  --color-surface-bright: #39393b;
+  --color-surface: #131315;
+  --color-primary: #5af0b3;
+  --color-status-error: #ef4444;
+  --color-surface-container-high: #2a2a2c;
+  --color-outline: #85948b;
+  --color-primary-fixed: #68fcbf;
+  --color-on-surface-variant: #bbcac0;
+  --color-on-error: #690005;
+  --color-primary-container: #34d399;
+  --color-tertiary: #ffccad;
+  --color-surface-variant: #353437;
+  --color-surface-dim: #131315;
+  --color-on-secondary: #313030;
+  --color-surface-container-highest: #353437;
+  --color-surface-container-lowest: #0e0e10;
+  --color-status-success: #34d399;
+  --color-surface-container-low: #1c1b1d;
+  --color-on-primary-fixed-variant: #005137;
+  --color-background: #131315;
+  --color-error-container: #93000a;
+  --color-surface-tint: #45dfa4;
+  --color-status-warning: #f59e0b;
+  --color-on-surface: #e5e1e4;
+  --color-on-tertiary: #502400;
+  --color-on-primary-fixed: #002114;
+  --color-inverse-surface: #e5e1e4;
+  --color-terminal-bg: #000000;
+  --color-on-primary-container: #00563b;
+  --color-on-primary: #003825;
+  --color-on-background: #e5e1e4;
+  --color-inverse-on-surface: #313032;
+  --color-primary-fixed-dim: #45dfa4;
+  --color-surface-container: #201f22;
+  --color-surface-border: #27272a;
+  --color-secondary: #c8c6c5;
+
+  --font-body-base: 'Geist', sans-serif;
+  --font-body-sm: 'Geist', sans-serif;
+  --font-display: 'Geist', sans-serif;
+  --font-headline-md: 'Geist', sans-serif;
+  --font-mono-data: 'JetBrains Mono', monospace;
+  --font-mono-label: 'JetBrains Mono', monospace;
+  --font-code-block: 'JetBrains Mono', monospace;
+
+  --font-size-code-block: 13px;
+  --font-size-body-sm: 12px;
+  --font-size-display: 32px;
+  --font-size-body-base: 14px;
+  --font-size-headline-md: 20px;
+  --font-size-mono-data: 13px;
+  --font-size-mono-label: 11px;
+}
+
+body {
+  font-family: var(--font-body-base);
+  font-size: var(--font-size-body-base);
+  background: var(--color-background);
+  color: var(--color-on-background);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-container-high);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-outline-variant);
+}
